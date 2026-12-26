@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@turf/simplify": "^7.5.1",
+    "echarts": "^6.1.0",
+    "esbuild": "^0.28.2",
+    "lucide-react": "^1.95.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "topojson-client": "^3.1.0"
+  },
+  "scripts": {
+    "build": "esbuild web/app.jsx --bundle --minify --outfile=docs/app.js",
+    "start": "python3 -m http.server 8502 --bind 127.0.0.1 --directory docs"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

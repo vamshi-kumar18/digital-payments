@@ -1,0 +1,4 @@
+node_modules/
+data/pulse/
+__pycache__/
+.DS_Store
